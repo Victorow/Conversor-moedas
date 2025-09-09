@@ -1,0 +1,17 @@
+/* src/App.css */
+.App {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-image: var(--background-gradient);
+  color: var(--text-primary);
+  transition: background-image 0.3s ease, color 0.3s ease;
+}
+
+main {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+}
